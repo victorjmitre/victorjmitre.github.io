@@ -1,0 +1,30 @@
+---
+layout: page
+title: "Speaking"
+permalink: /speaking/
+eyebrow: "Speaking and teaching"
+heading: "Speaking and teaching"
+lead: "I speak and teach on leadership, philanthropy, and change management, for audiences from seminarians to fundraising executives."
+description: "Talks, workshops, and guest lectures by Victor J. Mitre Jr., Ph.D., on leadership, philanthropy, stewardship, and change management."
+---
+<h2>Selected talks</h2>
+<ul class="talks">
+{% for talk in site.data.speaking %}
+  <li>
+    <strong>{{ talk.title }}</strong>
+    <span>{{ talk.host }}</span>
+    {% if talk.detail %}<span>{{ talk.detail }}</span>{% endif %}
+  </li>
+{% endfor %}
+</ul>
+
+<h2>Topics I am glad to address</h2>
+<ul>
+  <li>Fundraising as an act of hospitality</li>
+  <li>Catholic stewardship for parish and diocesan leaders</li>
+  <li>Inclusive leadership</li>
+  <li>Generational wealth and how giving is passed on</li>
+  <li>Telling the story of a mission and its impact</li>
+</ul>
+
+<p>To invite me to speak, <a href="{{ '/contact/' | relative_url }}">get in touch</a>.</p>

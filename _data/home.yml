@@ -1,0 +1,43 @@
+stats:
+  - figure: "$10M"
+    label: "Lilly Endowment grant, secured through a proposal I co-led at Mount Angel Abbey and Seminary"
+  - figure: "$15M"
+    label: "raised by an annual appeal I revitalized with volunteers at the Archdiocese of Seattle"
+  - figure: "$10M+"
+    label: "secured through personal solicitations at Goodwill of the Olympics and Rainier Region"
+  - figure: "20+"
+    label: "years leading fundraising for faith, education, and human services"
+
+pillars:
+  - title: "Campaigns and major gifts"
+    text: "Comprehensive and capital campaigns, major and principal gifts, planned giving, and foundation grants, built on personal relationships with the people who give."
+  - title: "Boards and leadership teams"
+    text: "Close partnership with trustees, presidents, bishops, and abbots, so that governance, engagement, and giving move together."
+  - title: "Teams, systems, and change"
+    text: "Development teams with clear goals, sound systems, and data that informs decisions, shaped by doctoral study in organizational development and change."
+
+sectors:
+  - title: "Catholic and faith-based"
+    places: "Mount Angel Abbey and Seminary; Archdiocese of Seattle; Diocese of Stockton"
+  - title: "Higher education"
+    places: "University of California, Merced; California State University, Stanislaus"
+  - title: "Community and human services"
+    places: "Goodwill of the Olympics and Rainier Region; MedicAlert Foundation International"
+
+firsts:
+  - lead: "The first Catholic Community Foundation"
+    rest: "in the Archdiocese of Seattle, as its founding president"
+  - lead: "The first million-dollar gift commitment"
+    rest: "in the Diocese of Stockton"
+  - lead: "The first Annual Fund"
+    rest: "at the University of California, Merced"
+  - lead: "The first tele-fundraising and enrollment call center"
+    rest: "at California State University, Stanislaus"
+
+approach:
+  - title: "Listen"
+    text: "Begin with people: their strengths, their perspectives, and what moves them."
+  - title: "Learn"
+    text: "Share the goal, the progress, and the obstacles openly."
+  - title: "Lead"
+    text: "Delegate to strengths, mentor, and build ownership."

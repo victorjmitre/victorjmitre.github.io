@@ -1,0 +1,38 @@
+title: "Victor J. Mitre Jr., Ph.D."
+tagline: "Fundraising and advancement executive"
+description: >-
+  Victor J. Mitre Jr., Ph.D., is a fundraising and advancement executive with more than
+  20 years of experience leading campaigns, major gifts, boards, and teams for Catholic
+  institutions, universities, and community nonprofits.
+url: "https://victorjmitre.github.io"
+baseurl: ""
+lang: "en-US"
+timezone: "America/Los_Angeles"
+
+author:
+  name: "Victor J. Mitre Jr., Ph.D."
+linkedin_url: "https://www.linkedin.com/in/victormitre"
+social:
+  name: "Victor J. Mitre Jr."
+  links:
+    - "https://www.linkedin.com/in/victormitre"
+
+markdown: kramdown
+permalink: pretty
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: "/assets/img/og-card.jpg"
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

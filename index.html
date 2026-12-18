@@ -1,21 +1,117 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Victor J. Mitre Jr., Ph.D.</title>
-  <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-           font-family: Georgia, "Times New Roman", serif; color: #1f2a37; background: #f8f7f4; }
-    main { text-align: center; padding: 2rem; }
-    h1 { font-size: 2rem; font-weight: normal; margin: 0 0 0.5rem; }
-    p { margin: 0; color: #5b6673; }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>Victor J. Mitre Jr., Ph.D.</h1>
-    <p>Website coming soon.</p>
-  </main>
-</body>
-</html>
+---
+layout: default
+description: "Victor J. Mitre Jr., Ph.D., leads fundraising and advancement for Catholic institutions, universities, and community nonprofits: campaigns, major gifts, boards, and teams, with more than 20 years of experience."
+---
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Fundraising and advancement executive</p>
+      <h1>Fundraising is an act of hospitality.</h1>
+      <p class="lead">I am Victor Mitre. For more than 20 years I have led fundraising for Catholic institutions, universities, and community nonprofits. My work is to make people feel welcome and to offer them a meaningful way to take part in a mission they believe in.</p>
+      <p class="actions">
+        <a class="button" href="{{ '/experience/' | relative_url }}">See my experience</a>
+        <a class="button button-ghost" href="{{ site.linkedin_url }}" rel="me noopener">Connect on LinkedIn</a>
+      </p>
+    </div>
+    <figure class="portrait">
+      <img src="{{ '/assets/img/victor-mitre.jpg' | relative_url }}" width="430" height="430" alt="Portrait of Victor J. Mitre Jr.">
+    </figure>
+  </div>
+</section>
+
+<section class="stats" aria-label="Results in brief">
+  <div class="wrap">
+    <dl class="stats-grid">
+      {% for stat in site.data.home.stats %}
+      <div class="stat">
+        <dt>{{ stat.figure }}</dt>
+        <dd>{{ stat.label }}</dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What I do</p>
+      <h2>Advancement leadership, from the first visit to the campaign</h2>
+    </div>
+    <div class="cards">
+      {% for pillar in site.data.home.pillars %}
+      <article class="card">
+        <h3>{{ pillar.title }}</h3>
+        <p>{{ pillar.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">A career of firsts</p>
+      <h2>Building what was not there before</h2>
+    </div>
+    <ul class="firsts">
+      {% for first in site.data.home.firsts %}
+      <li><strong>{{ first.lead }}</strong><span>{{ first.rest }}</span></li>
+      {% endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/experience/' | relative_url }}">Read the full record</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Where I have served</p>
+      <h2>Three kinds of mission</h2>
+    </div>
+    <div class="cards">
+      {% for sector in site.data.home.sectors %}
+      <article class="card">
+        <h3>{{ sector.title }}</h3>
+        <p>{{ sector.places }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How I lead</p>
+      <h2>Listen, learn, lead</h2>
+    </div>
+    <div class="steps">
+      {% for step in site.data.home.approach %}
+      <div class="step">
+        <h3>{{ step.title }}</h3>
+        <p>{{ step.text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="more"><a href="{{ '/approach/' | relative_url }}">More on my approach</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Scholar and practitioner</p>
+      <h2>Credentials</h2>
+    </div>
+    <ul class="credentials">
+      <li>PhD, Organizational Development and Change</li>
+      <li>Executive MBA</li>
+      <li>Chartered Advisor in Philanthropy (CAP&reg;)</li>
+    </ul>
+    <p class="more"><a href="{{ '/research/' | relative_url }}">About my research</a></p>
+  </div>
+</section>
+
+{% include cta.html %}

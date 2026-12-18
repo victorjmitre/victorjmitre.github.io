@@ -1,0 +1,27 @@
+---
+layout: page
+title: "Experience"
+permalink: /experience/
+eyebrow: "Experience"
+heading: "A career in advancement"
+lead: "From a university call center to leading advancement for an archdiocese and a Benedictine abbey."
+description: "The career of Victor J. Mitre Jr., Ph.D.: Mount Angel Abbey and Seminary, the Archdiocese of Seattle, Goodwill of the Olympics and Rainier Region, the Diocese of Stockton, MedicAlert Foundation International, UC Merced, and CSU Stanislaus."
+---
+<ol class="timeline">
+{% for job in site.data.experience %}
+  <li>
+    <p class="years">{{ job.years }}</p>
+    <h2>{{ job.role }}</h2>
+    {% if job.role_note %}<p class="role-note">{{ job.role_note }}</p>{% endif %}
+    <p class="org">{{ job.organization }} &middot; {{ job.location }}</p>
+    {% if job.summary %}<p class="summary">{{ job.summary }}</p>{% endif %}
+    {% if job.highlights %}
+    <ul>
+      {% for item in job.highlights %}
+      <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </li>
+{% endfor %}
+</ol>
