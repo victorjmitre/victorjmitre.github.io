@@ -16,5 +16,14 @@
 {{ content }}
   </main>
   {% include footer.html %}
+  <script>
+    // Links to other sites open in a new tab, so visitors keep this site open.
+    document.querySelectorAll('a[href^="http"]').forEach(function (link) {
+      if (link.hostname && link.hostname !== window.location.hostname) {
+        link.target = "_blank";
+        link.relList.add("noopener");
+      }
+    });
+  </script>
 </body>
 </html>
