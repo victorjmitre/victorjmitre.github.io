@@ -11,7 +11,7 @@ hide_cta: true
 
 The best way to reach me is on LinkedIn.
 
-<p class="actions"><a class="button" href="{{ site.linkedin_url }}" target="_blank" rel="me noopener">Connect on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+<p class="actions"><a class="button" href="{{ site.linkedin_url }}" target="_blank" rel="me noopener">Connect on LinkedIn</a></p>
 
 ## For boards and search partners
 
