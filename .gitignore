@@ -1,0 +1,18 @@
+# Working notes for Claude sessions; not part of the public site
+CLAUDE.md
+.claude/
+
+# Windows and editor leftovers
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+.DS_Store
+
+# Never publish keys or secrets
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
