@@ -15,7 +15,7 @@ The best way to reach me is on LinkedIn.
 
 ## For boards and search partners
 
-I am based in Oregon and open to relocating for the right role. I am glad to share a résumé and references on request.
+I am based in Oregon and open to relocating for the right role. I am glad to share a resume and references on request.
 
 ## For event organizers
 
